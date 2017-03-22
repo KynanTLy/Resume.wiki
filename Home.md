@@ -1,1 +1,1 @@
-![Kynan T. Ly Resume](https://github.com/KynanTLy/Resume/blob/master/Kynan%20T.%20Ly%20Resume%202017.pdf)
+![Kynan T. Ly Resume](https://github.com/KynanTLy/Resume/blob/master/Kynan's%20Resume.pdf)
